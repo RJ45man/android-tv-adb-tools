@@ -10,3 +10,5 @@ They're pretty crappy and simplistic.
 4. PM dump: lists a whole frickton of attributes of a package of your choosing; intents are right at the top. play around, see what hidden menus you can access! am start starts the intents
 5. Screenshot: really nice screenshotting tool i struggled to make, finds package name that's on screen and active, sets that as the name, puts it into screenshot folder (incrementing, if
    you screenshot the same app 2x it'll increment file name to _2)
+
+(I had ADB thru ethernet connected <-> to and fro the TV) 
